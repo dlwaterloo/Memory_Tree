@@ -1,0 +1,23 @@
+{
+  "name": "photo-tree",
+  "version": "1.0.0",
+  "description": "Interactive 3D Christmas tree experience with hand gesture recognition",
+  "type": "module",
+  "scripts": {
+    "dev": "npx http-server src -p 8080 -c-1 --cors",
+    "start": "npx http-server src -p 8080 -c-1 --cors"
+  },
+  "keywords": [
+    "three.js",
+    "webgl",
+    "mediapipe",
+    "gesture-recognition",
+    "interactive",
+    "3d"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
+
